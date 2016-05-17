@@ -29,7 +29,8 @@ When it comes to night photography, you would definitely need extra lights. With
 9.	Pick the right camera 
 While picking a camera, the first thing you need to look for is high megapixels and better resolution. Also, it’s important that the camera has different viewing modes to make it suitable for all lighting conditions. 
 10.	Picking the lens 
-Since you would be using the entire lens throughout the flight, it is important to make sure the lens is perfectly stable during the flight and does not get affected by turbulence. The lens will also depend on whether you want to take panoramic or close up shots. Click to read [guide and tips on how to buy camera lens](http://www.retrievephotos.com/article/camera-lens-buying-guide.php)
+Since you would be using the entire lens throughout the flight, it is important to make sure the lens is perfectly stable during the flight and does not get affected by turbulence. The lens will also depend on whether you want to take panoramic or close up shots. Click to read [guide and tips on how to buy camera lens](http://www.retrievephotos.com/article/camera-lens-buying-guide.php).
+
 Telephoto zoom lens are great if you want to focus right on the object. But because of their weight, they can be difficult to manoeuvre on a drone.
 If you are looking to capture the entire plain in a panoramic manner, wide angle lens are perfect. And if you are a beginner at Ariel photography, you should definitely stay away from prime lenses. 
 
