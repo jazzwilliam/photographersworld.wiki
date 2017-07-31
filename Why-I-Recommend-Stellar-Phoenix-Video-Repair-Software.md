@@ -36,4 +36,4 @@ Next, the screen displayed a confirmation message showing a link to the location
 
 **Final Thoughts**
 
-I was able to repair 90% of the corrupt videos and the rest were thumbnails and beyond repair. Still, I was satisfied with  Stellar Phoenix Video Repair as the entire process was hassle-free and did not require one to have a technical know-how. Last but not the least, the time taken for repairing the files depends on the size, number of the video of the files, and complexity as well. Overall, the process was relatively straight forward. I give it a 9/10!
+I was able to repair 90% of the corrupt videos and the rest were thumbnails and beyond repair. Still, I was satisfied with   as the entire process was hassle-free and did not require one to have a technical know-how. Last but not the least, the time taken for repairing the files depends on the size, number of the video of the files, and complexity as well. Overall, the process was relatively straight forward. I give it a 9/10!
