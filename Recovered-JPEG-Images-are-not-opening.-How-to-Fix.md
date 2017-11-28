@@ -67,5 +67,6 @@ If these don’t resolve the issue, we recommend going with the option of a reli
 There you are… Stellar Phoenix JPEG Repair software repairs JPEG Images which are not opening after recovery giving back the access to your precious moments without sacrificing much in the way of quality. 
 
 **On a whole**
+
 Since there are two probable cases i.e. either you can repair JPEG images or not, it is quite a complex task to choose the optimal option that can deliver what it is expected to. Following any of the above-mentioned procedure may yield the satisfactory result; but, when the issue intensifies, they are most likely to disappoint you excluding Stellar Phoenix JPEG Repair. 
 Stellar Phoenix JPEG Repair lets you repair all your corrupt JPEG images within simple steps and you don’t require any prior technical knowledge to operate the software. Within few clicks, you will have the accessible JPEG images without compromising on the picture quality.
